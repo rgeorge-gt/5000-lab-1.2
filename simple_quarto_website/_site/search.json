@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "simple_quarto_website",
+    "section": "",
+    "text": "This website demonstrates a simple Quarto website that includes structured content, math, tables, and modern layout features.\n\n“Quality is never an accident; it is always the result of intelligent effort.” — John Ruskin"
+  },
+  {
+    "objectID": "index.html#primary-goals",
+    "href": "index.html#primary-goals",
+    "title": "simple_quarto_website",
+    "section": "Primary Goals",
+    "text": "Primary Goals\n\nPresent a clear, navigable summary of the project\nDemonstrate Quarto formatting features\nProvide reproducible content for collaborators1\n\n\nKey Deliverables\n\nStructured web page with headers and table of contents\nExample math formulas"
+  },
+  {
+    "objectID": "index.html#footnotes",
+    "href": "index.html#footnotes",
+    "title": "simple_quarto_website",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nThis footnote clarifies that content is intended for collaborative, reproducible workflows.↩︎"
+  },
+  {
+    "objectID": "slides/slides.html#slide-1-introduction",
+    "href": "slides/slides.html#slide-1-introduction",
+    "title": "Project Slide Deck",
+    "section": "1 Slide 1 — Introduction",
+    "text": "1 Slide 1 — Introduction\nWelcome to the project slide deck.\nCitation example: (Knuth and Bibby 1986)"
+  },
+  {
+    "objectID": "slides/slides.html#slide-2-images",
+    "href": "slides/slides.html#slide-2-images",
+    "title": "Project Slide Deck",
+    "section": "2 Slide 2 — Images",
+    "text": "2 Slide 2 — Images\n \n\n\n\n\n\n\n\n\n\n\n\n\n\nKnuth, Donald Ervin, and Duane Bibby. 1986. The TeXbook. Vol. 1993. Reading, MA, USA: Addison-Wesley."
+  }
+]

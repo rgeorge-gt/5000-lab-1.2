@@ -1,0 +1,29 @@
+---
+title: "simple_quarto_website"
+author: "Robert George"
+date: "2025-09-17"
+format: html
+---
+
+
+# Executive Summary
+
+This website demonstrates a simple Quarto website that includes structured content, math, tables, and modern layout features.
+
+> "Quality is never an accident; it is always the result of intelligent effort." — John Ruskin
+
+# Objectives
+
+## Primary Goals
+
+- Present a clear, navigable summary of the project
+- Demonstrate Quarto formatting features
+- Provide reproducible content for collaborators[^1]
+
+[^1]: This footnote clarifies that content is intended for collaborative, reproducible workflows.
+
+### Key Deliverables
+
+- Structured web page with headers and table of contents
+- Example math formulas
+
